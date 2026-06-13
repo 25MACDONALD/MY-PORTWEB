@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Macdonald Wakhungu | Portfolio</title>
+    
+    <style>
+        /* Custom Variables for Easy Theming */
+        :root {
+            --primary-color: #2563eb; /* Modern Blue */
+            --text-color: #333333;
+            --light-bg: #f8fafc;
+            --white: #ffffff;
+            --transition: all 0.3s ease;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            color: var(--text-color);
+            line-height: 1.6;
+            background-color: var(--white);
+        }
+
+        /* Navbar */
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1.5rem 10%;
+            background: var(--white);
+            box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: var(--primary-color);
+        }
+
+        .nav-links {
+            display: flex;
+            list-style: none;
+        }
+
+        .nav-links li {
+            margin-left: 2rem;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: var(--text-color);
+            font-weight: 500;
+            transition: var(--transition);
+        }
+
+        .nav-links a:hover {
+            color: var(--primary-color);
+        }
+
+        /* Sections */
+        .container {
+            padding: 5rem 10%;
+        }
+
+        .gray-bg {
+            background-color: var(--light-bg);
+        }
+
+        h2 {
+            font-size: 2rem;
+            margin-bottom: 2rem;
+            position: relative;
+        }
+
+        /* Hero */
+        .hero-section {
+            height: 80vh;
+            display: flex;
+            align-items: center;
+            padding: 0 10%;
+            background: linear-gradient(135deg, #eff6ff 0%, #ffffff 100%);
+        }
+
+        .hero-content h1 {
+            font-size: 3.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .highlight {
+            color: var(--primary-color);
+        }
+
+        /* Buttons */
+        .btn {
+            display: inline-block;
+            padding: 0.75rem 1.5rem;
+            background-color: var(--primary-color);
+            color: var(--white);
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: 600;
+            transition: var(--transition);
+            margin-top: 1rem;
+        }
+
+        .btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(37, 99, 235, 0.2);
+        }
+
+        /* Grids */
+        .skills-grid, .projects-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+        }
+
+        .skill-card, .project-card {
+            background: var(--white);
+            padding: 1.5rem;
+            border-radius: 8px;
+            border: 1px solid #e2e8f0;
+            transition: var(--transition);
+        }
+
+        .project-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+        }
+
+        .project-tags {
+            margin-top: 1rem;
+        }
+
+        .project-tags span {
+            font-size: 0.8rem;
+            background: #dbeafe;
+            color: var(--primary-color);
+            padding: 0.25rem 0.5rem;
+            border-radius: 4px;
+            margin-right: 0.5rem;
+        }
+
+        footer {
+            text-align: center;
+            padding: 2rem;
+            background: #1e293b;
+            color: var(--white);
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <div class="logo">MW.</div>
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="hero" class="hero-section">
+        <div class="hero-content">
+            <h1>Hi, I'm <span class="highlight">Macdonald Wakhungu</span></h1>
+            <p>Software Developer & Community Organizer</p>
+            <a href="#projects" class="btn">View My Work</a>
+        </div>
+    </section>
+
+    <section id="about" class="container">
+        <h2>About Me</h2>
+        <p>I am a passionate developer focused on building clean, impactful web applications and digital solutions. I enjoy turning complex problems into simple, beautiful, and intuitive designs.</p>
+    </section>
+
+    <section id="skills" class="container gray-bg">
+        <h2>Skills & Tech Stack</h2>
+        <div class="skills-grid">
+            <div class="skill-card">HTML5 & CSS3</div>
+            <div class="skill-card">JavaScript (ES6+)</div>
+            <div class="skill-card">Responsive Web Design</div>
+            <div class="skill-card">ASP.NET Core (Backend)</div>
+        </div>
+    </section>
+
+    <section id="projects" class="container">
+        <h2>Featured Projects</h2>
+        <div class="projects-grid">
+            <div class="project-card">
+                <h3>E-Learning Portal</h3>
+                <p>An interactive platform built to streamline revision, featuring secure authentication and user dashboards.</p>
+                <div class="project-tags"><span>HTML</span> <span>CSS</span> <span>JS</span></div>
+            </div>
+            <div class="project-card">
+                <h3>Progressive Web App (PWA)</h3>
+                <p>A lightweight, mobile-first web application designed for local business management and high offline performance.</p>
+                <div class="project-tags"><span>PWA</span> <span>JavaScript</span></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="container gray-bg">
+        <h2>Get In Touch</h2>
+        <p>Whether you have a project in mind or just want to connect, feel free to reach out!</p>
+        <a href="https://wa.me/254728684623" target="_blank" rel="noopener noreferrer" class="btn">Say Hello</a>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Macdonald Wakhungu. All rights reserved.</p>
+    </footer>
+
+    <script>
+        console.log("Portfolio single-file layout successfully loaded with WhatsApp integration!");
+    </script>
+</body>
+</html>
